@@ -1,0 +1,52 @@
+# Visual Studio
+.vs/
+/x64/
+Debug/
+Release/
+Zoje/x64/
+Zoje/Debug/
+Zoje/Release/
+
+# Build results
+*.exe
+*.pdb
+*.obj
+*.log
+*.tlog
+*.recipe
+*.metagen
+*.lastbuildstate
+*.ilk
+*.ipch
+
+# DLL
+x64/*.dll
+Debug/*.dll
+Release/*.dll
+Zoje/x64/*.dll
+Zoje/Debug/*.dll
+Zoje/Release/*.dll
+
+#DLL
+!lib/*.dll
+!lib/x64/*.dll
+!lib/x86/*.dll
+
+# Intermediate files
+*.aps
+*.user
+*.suo
+*.sdf
+*.db
+*.db-shm
+*.db-wal
+
+# SQLite database
+*.sqlite
+
+# NuGet packages
+packages/
+
+# User-specific files
+*.vcxproj.user
+*.vcxproj.filters
